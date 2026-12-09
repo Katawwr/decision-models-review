@@ -491,6 +491,11 @@ def main_set_tables(runs: dict[str, list[dict]], manifest: list[dict]) -> dict[s
                      "usd_per_1000_at_openrouter_list": (mean_tokens / 1e6 * list_price * 1000)
                      if (mean_tokens is not None and list_price is not None) else None,
                      "usd_per_1000_at_first_party_list": (mean_tokens / 1e6 * maker_price * 1000)
+                     if (mean_tokens is not None and maker_price is not None) else None,
+                     "usd_per_million_input_tokens_openrouter_list": list_price,
+                     "usd_per_million_input_tokens_first_party_list": maker_price,
+                     "usd_per_million_decisions": (sum(costs) / len(costs) * 1e6) if costs else None,
+                     "usd_per_million_decisions_at_first_party_list": (mean_tokens * maker_price)
                      if (mean_tokens is not None and maker_price is not None) else None})
     tables["speed"] = pd.DataFrame(speed)
     tables["cost"] = pd.DataFrame(cost)

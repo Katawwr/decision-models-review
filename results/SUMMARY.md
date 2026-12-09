@@ -155,11 +155,11 @@ Excluded rows: 1 listed in results/handcheck/rejected_ids_2026-11-22.txt: b11-00
 
 ## cost
 
-| model_key | n_calls | usd_per_1000_decisions | mean_input_tokens | usd_per_1000_at_openrouter_list | usd_per_1000_at_first_party_list |
-|---|---|---|---|---|---|
-| clef | 4076 | 0.09143 | 381 | 0.07314 | 0.09143 |
-| gemini | 4076 | 0.03714 | 371.4 | 0.03714 | 0.03714 |
-| jev | 4076 | 0.02298 | 547.2 | 0.02298 | 0.02298 |
+| model_key | n_calls | usd_per_1000_decisions | mean_input_tokens | usd_per_1000_at_openrouter_list | usd_per_1000_at_first_party_list | usd_per_million_input_tokens_openrouter_list | usd_per_million_input_tokens_first_party_list | usd_per_million_decisions | usd_per_million_decisions_at_first_party_list |
+|---|---|---|---|---|---|---|---|---|---|
+| clef | 4076 | 0.09143 | 381 | 0.07314 | 0.09143 | 0.192 | 0.24 | 91.43 | 91.43 |
+| gemini | 4076 | 0.03714 | 371.4 | 0.03714 | 0.03714 | 0.1 | 0.1 | 37.14 | 37.14 |
+| jev | 4076 | 0.02298 | 547.2 | 0.02298 | 0.02298 | 0.042 | 0.042 | 22.98 | 22.98 |
 
 ## tokens
 

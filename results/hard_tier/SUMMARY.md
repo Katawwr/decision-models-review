@@ -180,11 +180,11 @@
 
 ## cost
 
-| model_key | n_calls | usd_per_1000_decisions | mean_input_tokens | usd_per_1000_at_openrouter_list | usd_per_1000_at_first_party_list |
-|---|---|---|---|---|---|
-| clef | 464 | 0.1126 | 469 | 0.09005 | 0.1126 |
-| gemini | 464 | 0.04631 | 463.1 | 0.04631 | 0.04631 |
-| jev | 464 | 0.02674 | 636.6 | 0.02674 | 0.02674 |
+| model_key | n_calls | usd_per_1000_decisions | mean_input_tokens | usd_per_1000_at_openrouter_list | usd_per_1000_at_first_party_list | usd_per_million_input_tokens_openrouter_list | usd_per_million_input_tokens_first_party_list | usd_per_million_decisions | usd_per_million_decisions_at_first_party_list |
+|---|---|---|---|---|---|---|---|---|---|
+| clef | 464 | 0.1126 | 469 | 0.09005 | 0.1126 | 0.192 | 0.24 | 112.6 | 112.6 |
+| gemini | 464 | 0.04631 | 463.1 | 0.04631 | 0.04631 | 0.1 | 0.1 | 46.31 | 46.31 |
+| jev | 464 | 0.02674 | 636.6 | 0.02674 | 0.02674 | 0.042 | 0.042 | 26.74 | 26.74 |
 
 ## tokens
 
