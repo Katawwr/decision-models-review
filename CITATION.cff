@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this benchmark or data, please cite it as below."
+title: "Decision Models Review: Decision Models as Agent Tool-Call Guards"
+authors:
+  - family-names: Rai
+    given-names: Katrina
+repository-code: "https://github.com/Katawwr/decision-models-review"
+url: "https://latent.space/p/decision-models-security/"
+license: MIT
+date-released: 2026-12-10
+keywords:
+  - decision models
+  - agent security
+  - tool-call gating
+  - prompt injection
+  - benchmark
